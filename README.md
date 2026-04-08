@@ -21,7 +21,8 @@ Task 1 – Sales Performance Dashboard
 -Interactive filters (time period, region, product category)
 
 ## Output Preview
-<img width="1436" height="805" alt="image" src="https://github.com/user-attachments/assets/77fca971-e9de-4cc5-bfee-bc66216e0895" />
+<img width="1436" height="805" alt="Screenshot_Dashboard" src="https://github.com/user-attachments/assets/ada27456-4d7b-44c4-993f-a22165e6e0d3" />
+
 
 
 ## Author
